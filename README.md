@@ -136,13 +136,11 @@ An intelligent agriculture assistant that helps farmers with:
 
 You can download my latest resume directly from the portfolio website.
 
----
 # 🌍 Live Website
 
 **Portfolio**
 
 https://muhammadazfar-ai.github.io/portfolio/
-
 # 📫 Connect With Me
 
 **GitHub**
