@@ -18,32 +18,25 @@
 <!-- ================= NAVBAR ================= -->
 
 <header>
-
 <nav class="navbar">
 
-    <div class="logo">
-        Muhammad Azfar
+    <div class="logo">Muhammad Azfar</div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+        ☰
     </div>
 
-<ul class="nav-links">
+    <ul class="nav-links">
+        <li><a onclick="showSection('home')">Home</a></li>
+        <li><a onclick="showSection('about')">About</a></li>
+        <li><a onclick="showSection('skills')">Skills</a></li>
+        <li><a onclick="showSection('projects')">Projects</a></li>
+        <li><a onclick="showSection('certificate')">Certificate</a></li>
+        <li><a onclick="showSection('education')">Education</a></li>
+        <li><a onclick="showSection('contact')">Contact</a></li>
+    </ul>
 
-    <li><a onclick="showSection('home')">Home</a></li>
-
-    <li><a onclick="showSection('about')">About</a></li>
-
-    <li><a onclick="showSection('skills')">Skills</a></li>
-
-    <li><a onclick="showSection('projects')">Projects</a></li>
-
-    <li><a onclick="showSection('certificate')">Certificate</a></li>
-
-    <li><a onclick="showSection('education')">Education</a></li>
-
-    <li><a onclick="showSection('contact')">Contact</a></li>
-
-</ul>
 </nav>
-
 </header>
 <!-- ================= HERO SECTION ================= -->
 
@@ -494,16 +487,13 @@ function showSection(id){
 
     let sections = document.querySelectorAll(".page-section");
 
-
     sections.forEach(section => {
-
         section.classList.remove("active");
-
     });
-
 
     document.getElementById(id).classList.add("active");
 
+    document.querySelector(".nav-links").classList.remove("active");
 
     window.scrollTo({
         top:0,
@@ -512,9 +502,13 @@ function showSection(id){
 
 }
 
+function toggleMenu(){
+
+    document.querySelector(".nav-links").classList.toggle("active");
+
+}
+
 </script>
 
-
 </body>
-
 </html>
