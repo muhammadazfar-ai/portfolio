@@ -13,6 +13,9 @@ Welcome to my personal portfolio website! This portfolio showcases my technical 
 ### About
 ![About](portfolio/about.png)
 
+### Skills
+![Skills](portfolio/skills.png)
+
 ### Projects
 ![Projects](portfolio/projects.png)
 
