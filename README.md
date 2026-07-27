@@ -5,44 +5,28 @@ Welcome to my personal portfolio website! This portfolio showcases my technical 
 ---
 
 # 📸 Portfolio Preview
+## 📸 Portfolio Screenshots
 
-## 🏠 Home
-<p align="center">
-  <img src="screenshots/home.png" alt="Home" width="100%">
-</p>
+### Home
+![Home](portfolio/home.png)
 
-## 👨‍💻 About
-<p align="center">
-  <img src="screenshots/about.png" alt="About" width="100%">
-</p>
+### About
+![About](portfolio/about.png)
 
-## 🛠 Skills
-<p align="center">
-  <img src="screenshots/skills.png" alt="Skills" width="100%">
-</p>
+### Projects
+![Projects](portfolio/projects.png)
 
-## 🚀 Projects
-<p align="center">
-  <img src="screenshots/projects.png" alt="Projects" width="100%">
-</p>
+### Skills
+![Skills](portfolio/skills.png)
 
-## 🏆 Certificate
-<p align="center">
-  <img src="screenshots/certificate.png" alt="Certificate" width="100%">
-</p>
+### Education
+![Education](portfolio/education.png)
 
-## 🎓 Education
-<p align="center">
-  <img src="screenshots/education.png" alt="Education" width="100%">
-</p>
+### Certificates
+![Certificates](portfolio/certificate.png)
 
-## 📞 Contact
-<p align="center">
-  <img src="screenshots/contact.png" alt="Contact" width="100%">
-</p>
-
----
-
+### Contact
+![Contact](portfolio/contact.png)
 # 🚀 About Me
 
 I am **Muhammad Azfar**, a BS Artificial Intelligence student with a strong passion for Artificial Intelligence, Machine Learning, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Generative AI.
