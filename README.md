@@ -1,77 +1,91 @@
 # 🌐 Muhammad Azfar | AI Engineer Portfolio
 
-Welcome to my personal portfolio website! This portfolio showcases my technical skills, AI projects, certifications, education, and contact information. It reflects my journey as an aspiring AI Engineer and highlights the technologies and projects I have worked on.
+Welcome to my personal portfolio website! This portfolio showcases my technical skills, AI projects, certifications, education, and contact information.
+
+It reflects my journey as an aspiring **AI Engineer** and highlights the technologies and intelligent applications I have built.
 
 ---
 
 # 📸 Portfolio Preview
-## 📸 Portfolio Screenshots
+
+## Screenshots
 
 ### Home
-![Home](portfolio/home.png)
+![Home](screenshots/home.png)
 
 ### About
-![About](portfolio/about.png)
+![About](screenshots/about.png)
 
 ### Skills
-![Skills](portfolio/skills.png)
-
-### Projects
-![Projects](portfolio/projects.png)
-
-### Skills
-![Skills](portfolio/skills.png)
+![Skills](screenshots/skills.png)
 
 ### Education
-![Education](portfolio/education.png)
+![Education](screenshots/education.png)
 
 ### Certificates
-![Certificates](portfolio/certificate.png)
+![Certificates](screenshots/certificate.png)
+
+### Projects
+![Projects](screenshots/projects.png)
 
 ### Contact
-![Contact](portfolio/contact.png)
+![Contact](screenshots/contact.png)
+
+---
+
 # 🚀 About Me
 
-I am **Muhammad Azfar**, a BS Artificial Intelligence student with a strong passion for Artificial Intelligence, Machine Learning, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Generative AI.
+I am **Muhammad Azfar**, a BS Artificial Intelligence student passionate about:
 
-I enjoy building intelligent applications that solve real-world problems and continuously expanding my knowledge in AI and software development.
+- Artificial Intelligence
+- Machine Learning
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Generative AI
+- Intelligent AI Applications
+
+I enjoy building AI-powered solutions that solve real-world problems and continuously improving my skills in AI engineering and software development.
 
 ---
 
 # ✨ Portfolio Features
 
-- Modern and responsive user interface
-- Smooth page navigation and animations
-- Professional portfolio design
-- Resume download
-- Technical skills showcase
-- AI project showcase
-- Certificate section
-- Education details
-- Contact information with direct links
-- Mobile-friendly layout
+- ✅ Modern AI/SaaS inspired UI design
+- ✅ Fully responsive layout
+- ✅ Smooth navigation and animations
+- ✅ Resume download functionality
+- ✅ Technical skills showcase
+- ✅ AI project showcase
+- ✅ Certificates section
+- ✅ Education details
+- ✅ Contact section
+- ✅ Mobile-friendly design
 
 ---
 
 # 🛠 Technologies Used
 
-### Frontend
+## Frontend
+
 - HTML5
 - CSS3
 - JavaScript
 
-### Programming Languages
+## Programming Languages
+
 - Python
 - Java
 - C++
 
-### AI & Development
-- Large Language Models (LLM)
+## AI & Development
+
+- Large Language Models (LLMs)
 - Retrieval-Augmented Generation (RAG)
 - Generative AI
+- Natural Language Processing (NLP)
 - Gradio
-- Git & GitHub
 - MySQL
+- Git & GitHub
 
 ---
 
@@ -79,14 +93,17 @@ I enjoy building intelligent applications that solve real-world problems and con
 
 ## 🤖 AI Resume Analyzer
 
-An AI-powered resume analysis system that:
+An AI-powered resume analysis system that helps users improve their resumes using Generative AI.
 
-- Extracts skills from resumes
-- Performs ATS-style resume scoring
-- Provides AI-powered career recommendations
-- Uses LLM and RAG for intelligent analysis
+### Features
 
-**Technologies**
+- Resume PDF analysis
+- Skill extraction
+- ATS-style resume scoring
+- AI-generated improvement suggestions
+- Career recommendations
+
+### Technologies
 
 - Python
 - LLM
@@ -95,37 +112,47 @@ An AI-powered resume analysis system that:
 - Generative AI
 - Gradio
 
+🔗 **Repository:**  
+[AI Resume Analyzer](https://github.com/muhammadazfar-ai/AI-Resume-Analyzer)
+
 ---
 
-## 💰 AI Financial Management System
+# 💰 AI Financial Management System
 
-A Java-based financial management system featuring:
+A Java-based financial management system designed using Object-Oriented Programming and database concepts.
 
-- Object-Oriented Programming
-- Database integration
+### Features
+
 - Financial record management
+- User management
+- Database integration
 - AI integration concepts
 
-**Technologies**
+### Technologies
 
 - Java
 - OOP
 - MySQL
-- Database
+- Database Management System
+
+🔗 **Repository:**  
+[AI Financial Management System](https://github.com/muhammadazfar-ai/AI-Financial-Management-System)
 
 ---
 
-## 🌾 Agri Smart – Generative AI Agriculture Assistant
+# 🌾 Agri Smart – Generative AI Agriculture Assistant
 
-An intelligent agriculture assistant that helps farmers with:
+An AI-powered agriculture assistant designed to help farmers with intelligent farming recommendations.
+
+### Features
 
 - Crop disease guidance
 - Fertilizer recommendations
 - Planting suggestions
-- Market information
-- AI-powered agricultural assistance
+- Agriculture knowledge assistance
+- AI-based recommendations
 
-**Technologies**
+### Technologies
 
 - Python
 - LLM API
@@ -133,36 +160,79 @@ An intelligent agriculture assistant that helps farmers with:
 - Generative AI
 - Gradio
 
+🔗 **Repository:**  
+[Agri Smart](https://github.com/muhammadazfar-ai/AgriSmart)
+
+---
+
+# 🧠 ResearchMind AI – Autonomous AI Research Agent
+
+ResearchMind AI is an intelligent research assistant that automates the research workflow using Generative AI, RAG, and AI-powered search.
+
+### Features
+
+- AI-powered web research
+- Intelligent information retrieval
+- Document understanding
+- RAG-based question answering
+- FAISS vector search
+- Source-based responses
+- Automated PDF research report generation
+
+### Technologies
+
+- Python
+- Gradio
+- Large Language Models (LLM)
+- Retrieval-Augmented Generation (RAG)
+- FAISS
+- LangChain
+- Groq API
+- Tavily API
+- Sentence Transformers
+- ReportLab
+
+🔗 **Repository:**  
+[ResearchMind AI](https://github.com/muhammadazfar-ai/ResearchMind-AI)
+
 ---
 
 # 📄 Resume
 
-You can download my latest resume directly from the portfolio website.
+Download my latest resume from my portfolio website:
 
-# 🌍 Live Website
+[Download Resume](https://muhammadazfar-ai.github.io/portfolio/)
 
-**Portfolio**
+---
 
+# 🌍 Live Portfolio Website
+
+🔗 **Portfolio:**  
 https://muhammadazfar-ai.github.io/portfolio/
+
+---
+
 # 📫 Connect With Me
 
-**GitHub**
+## GitHub
 
-https://github.com/muhammadazfar-ai
+🔗 https://github.com/muhammadazfar-ai
 
-**LinkedIn**
 
-https://www.linkedin.com/in/muhammad-azfar-0a4274385
+## LinkedIn
 
-**Email**
+🔗 https://www.linkedin.com/in/muhammad-azfar-0a4274385
 
-muhammadazfar2331@gmail.com
+
+## Email
+
+✉️ muhammadazfar2331@gmail.com
 
 ---
 
 # ⭐ Support
 
-If you found this portfolio helpful or inspiring, consider giving this repository a ⭐ on GitHub.
+If you found this portfolio useful or inspiring, consider giving this repository a ⭐ on GitHub.
 
 ---
 
