@@ -3,32 +3,31 @@
 Welcome to my personal portfolio website! This portfolio showcases my technical skills, AI projects, certifications, education, and contact information.
 
 It reflects my journey as an aspiring **AI Engineer** and highlights the technologies and intelligent applications I have built.
+
 # 📸 Portfolio Preview
 
 ## 📸 Portfolio Screenshots
 
 ### Home
-![Home](https://raw.githubusercontent.com/muhammadazfar-ai/portfolio/main/screenshots/home.png)
+![Home](portfolio/home.png)
 
 ### About
-![About](https://raw.githubusercontent.com/muhammadazfar-ai/portfolio/main/screenshots/about.png)
+![About](portfolio/about.png)
 
 ### Skills
-![Skills](https://raw.githubusercontent.com/muhammadazfar-ai/portfolio/main/screenshots/skills.png)
+![Skills](portfolio/skills.png)
 
 ### Projects
-![Projects](https://raw.githubusercontent.com/muhammadazfar-ai/portfolio/main/screenshots/projects.png)
+![Projects](portfolio/projects.png)
 
 ### Education
-![Education](https://raw.githubusercontent.com/muhammadazfar-ai/portfolio/main/screenshots/education.png)
+![Education](portfolio/education.png)
 
 ### Certificates
-![Certificates](https://raw.githubusercontent.com/muhammadazfar-ai/portfolio/main/screenshots/certificate.png)
+![Certificates](portfolio/certificate.png)
 
 ### Contact
-![Contact](https://raw.githubusercontent.com/muhammadazfar-ai/portfolio/main/screenshots/contact.png)
-
----
+![Contact](portfolio/contact.png)---
 # 🚀 About Me
 
 I am **Muhammad Azfar**, a BS Artificial Intelligence student passionate about:
