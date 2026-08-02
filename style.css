@@ -12,11 +12,11 @@
 html {
     scroll-behavior: smooth;
 }
-
 body {
-    background: #0b1120;
+    background: linear-gradient(135deg, #020617 0%, #0f172a 50%, #1e293b 100%);
     color: #ffffff;
     line-height: 1.6;
+    overflow-x: hidden;
 }
 
 
@@ -258,72 +258,93 @@ section {
 }
 
 
-
 /* ================================
    PROJECT CARDS
 ================================ */
-.projects-container {
 
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 30px;
-    justify-items: center;
-
+.projects-container{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+    max-width:1200px;
+    margin:auto;
 }
 
-
-/* Third card center */
-.project-card:nth-child(3) {
-
-    grid-column: 1 / -1;
-    width: 50%;
-    justify-self: center;
-
+.project-card{
+    background:#1f2937;
+    border-radius:18px;
+    overflow:hidden;
+    border:1px solid #2d3748;
+    transition:.35s ease;
+    display:flex;
+    flex-direction:column;
 }
 
-
-.project-card {
-
-    width: 100%;
-    background: #1f2937;
-    border-radius: 15px;
-    overflow: hidden;
-    transition: 0.3s ease;
-
+.project-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(56,189,248,.18);
 }
 
-
-.project-card:hover {
-
-    transform: translateY(-10px);
-
+.project-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
 }
 
-
-.project-card img {
-
-    width: 100%;
-    height: 220px;
-    object-fit: contain;
-    border-radius: 15px;
-    background: #111827;
-    padding: 15px;
-
+.project-content{
+    padding:25px;
+    display:flex;
+    flex-direction:column;
+    flex:1;
 }
 
-
-.project-content {
-
-    padding: 25px;
-
+.project-content h3{
+    color:#38bdf8;
+    margin-bottom:15px;
+    font-size:22px;
 }
 
+.project-content p{
+    color:#cbd5e1;
+    flex:1;
+    margin-bottom:20px;
+}
 
-.project-content h3 {
+.tech-tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-bottom:18px;
+}
 
-    color: #38bdf8;
-    margin-bottom: 10px;
+.tech-tags span{
+    background:#0ea5e9;
+    color:#fff;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:13px;
+}
 
+.project-buttons{
+    display:flex;
+    gap:15px;
+}
+
+.project-buttons a{
+    flex:1;
+    text-align:center;
+    text-decoration:none;
+    background:#38bdf8;
+    color:#020617;
+    padding:12px;
+    border-radius:8px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.project-buttons a:hover{
+    background:#0ea5e9;
+    transform:translateY(-3px);
 }
 
 
@@ -618,14 +639,6 @@ footer {
     .projects-container{
 
         grid-template-columns:1fr;
-
-    }
-
-
-    .project-card:nth-child(3){
-
-        width:100%;
-        grid-column:auto;
 
     }
 
