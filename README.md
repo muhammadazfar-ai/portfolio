@@ -8,29 +8,27 @@ It reflects my journey as an aspiring **AI Engineer** and highlights the technol
 ## 📸 Portfolio Screenshots
 
 ### Home
-![Home](screenshots/home.png)
+![Home](https://raw.githubusercontent.com/muhammadazfar-ai/portfolio/main/screenshots/home.png)
 
 ### About
-![About](screenshots/about.png)
+![About](https://raw.githubusercontent.com/muhammadazfar-ai/portfolio/main/screenshots/about.png)
 
 ### Skills
-![Skills](screenshots/skills.png)
+![Skills](https://raw.githubusercontent.com/muhammadazfar-ai/portfolio/main/screenshots/skills.png)
 
 ### Projects
-![Projects](screenshots/projects.png)
+![Projects](https://raw.githubusercontent.com/muhammadazfar-ai/portfolio/main/screenshots/projects.png)
 
 ### Education
-![Education](screenshots/education.png)
+![Education](https://raw.githubusercontent.com/muhammadazfar-ai/portfolio/main/screenshots/education.png)
 
 ### Certificates
-![Certificates](screenshots/certificate.png)
+![Certificates](https://raw.githubusercontent.com/muhammadazfar-ai/portfolio/main/screenshots/certificate.png)
 
 ### Contact
-![Contact](screenshots/contact.png)
+![Contact](https://raw.githubusercontent.com/muhammadazfar-ai/portfolio/main/screenshots/contact.png)
 
 ---
-
-# 🚀 About Me
 # 🚀 About Me
 
 I am **Muhammad Azfar**, a BS Artificial Intelligence student passionate about:
@@ -195,20 +193,10 @@ ResearchMind AI is an intelligent research assistant that automates the research
 
 ---
 
-# 📄 Resume
-
-Download my latest resume from my portfolio website:
-
-[Download Resume](https://muhammadazfar-ai.github.io/portfolio/)
-
----
-
 # 🌍 Live Portfolio Website
 
 🔗 **Portfolio:**  
-https://muhammadazfar-ai.github.io/portfolio/
-
----
+[Visit My Portfolio](https://muhammadazfar-ai.github.io/portfolio/)
 
 # 📫 Connect With Me
 
