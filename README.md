@@ -27,7 +27,10 @@ It reflects my journey as an aspiring **AI Engineer** and highlights the technol
 ![Certificates](portfolio/certificate.png)
 
 ### Contact
-![Contact](portfolio/contact.png)---
+![Contact](portfolio/contact.png)
+
+---
+
 # 🚀 About Me
 
 I am **Muhammad Azfar**, a BS Artificial Intelligence student passionate about:
@@ -195,7 +198,9 @@ ResearchMind AI is an intelligent research assistant that automates the research
 # 🌍 Live Portfolio Website
 
 🔗 **Portfolio:**  
-[Visit My Portfolio](https://muhammadazfar-ai.github.io/portfolio/)
+[Visit My Live Portfolio](https://muhammadazfar-ai.github.io/portfolio/)
+
+---
 
 # 📫 Connect With Me
 
