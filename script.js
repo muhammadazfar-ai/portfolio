@@ -1,35 +1,53 @@
-// Main section switching function with history tracking
+/**
+ * Switch between active page sections smoothly
+ * @param {string} id - Target section ID
+ * @param {boolean} pushToHistory - Record navigation in browser history
+ */
 function showSection(id, pushToHistory = true) {
     let sections = document.querySelectorAll(".page-section");
-
+    
+    // Hide all sections
     sections.forEach(section => {
         section.classList.remove("active");
     });
 
+    // Reveal target section
     const targetSection = document.getElementById(id);
     if (targetSection) {
-        targetSection.classList.add("active");
+        setTimeout(() => {
+            targetSection.classList.add("active");
+        }, 50);
     }
 
-    document.querySelector(".nav-links").classList.remove("active");
+    // Hide dropdown navbar on selection
+    const navLinks = document.querySelector(".nav-links");
+    if (navLinks) {
+        navLinks.classList.remove("active");
+    }
 
+    // Scroll back to top smoothly
     window.scrollTo({
         top: 0,
         behavior: "smooth"
     });
 
-    // Pushes the opened section ID into the browser history stack
+    // Hash tracking
     if (pushToHistory) {
         history.pushState({ sectionId: id }, "", "#" + id);
     }
 }
 
-// Mobile menu toggle
+/**
+ * Toggle mobile dropdown menu visibility
+ */
 function toggleMenu() {
-    document.querySelector(".nav-links").classList.toggle("active");
+    const navLinks = document.querySelector(".nav-links");
+    if (navLinks) {
+        navLinks.classList.toggle("active");
+    }
 }
 
-// Fixes the Back/Forward browser button navigation
+// Browser navigation handlers
 window.addEventListener("popstate", function (event) {
     if (event.state && event.state.sectionId) {
         showSection(event.state.sectionId, false);
@@ -39,7 +57,7 @@ window.addEventListener("popstate", function (event) {
     }
 });
 
-// Handles direct page reloads or section links (e.g. portfolio.com/#skills)
+// Load handler
 window.addEventListener("DOMContentLoaded", function () {
     let hash = window.location.hash.substring(1);
     let initialSection = hash || "home";
