@@ -1,12 +1,12 @@
-# 🌐 Muhammad Azfar | AI Engineer Portfolio
+#  Muhammad Azfar | AI Engineer Portfolio
 
 Welcome to my personal portfolio website! This portfolio showcases my technical skills, AI projects, certifications, education, and contact information.
 
 It reflects my journey as an aspiring **AI Engineer** and highlights the technologies and intelligent applications I have built.
 
-# 📸 Portfolio Preview
+# Portfolio Preview
 
-## 📸 Portfolio Screenshots
+## Portfolio Screenshots
 
 ### Home
 ![Home](portfolio/home.png)
@@ -31,7 +31,7 @@ It reflects my journey as an aspiring **AI Engineer** and highlights the technol
 
 ---
 
-# 🚀 About Me
+#  About Me
 
 I am **Muhammad Azfar**, a BS Artificial Intelligence student passionate about:
 
@@ -46,7 +46,7 @@ I enjoy building AI-powered solutions that solve real-world problems and continu
 
 ---
 
-# ✨ Portfolio Features
+# Portfolio Features
 
 - ✅ Modern AI/SaaS inspired UI design
 - ✅ Fully responsive layout
@@ -61,7 +61,7 @@ I enjoy building AI-powered solutions that solve real-world problems and continu
 
 ---
 
-# 🛠 Technologies Used
+# Technologies Used
 
 ## Frontend
 
@@ -87,9 +87,9 @@ I enjoy building AI-powered solutions that solve real-world problems and continu
 
 ---
 
-# 🚀 Featured Projects
+# Featured Projects
 
-## 🤖 AI Resume Analyzer
+## AI Resume Analyzer
 
 An AI-powered resume analysis system that helps users improve their resumes using Generative AI.
 
@@ -115,7 +115,7 @@ An AI-powered resume analysis system that helps users improve their resumes usin
 
 ---
 
-# 💰 AI Financial Management System
+# AI Financial Management System
 
 A Java-based financial management system designed using Object-Oriented Programming and database concepts.
 
@@ -138,7 +138,7 @@ A Java-based financial management system designed using Object-Oriented Programm
 
 ---
 
-# 🌾 Agri Smart – Generative AI Agriculture Assistant
+#  Agri Smart – Generative AI Agriculture Assistant
 
 An AI-powered agriculture assistant designed to help farmers with intelligent farming recommendations.
 
@@ -163,7 +163,7 @@ An AI-powered agriculture assistant designed to help farmers with intelligent fa
 
 ---
 
-# 🧠 ResearchMind AI – Autonomous AI Research Agent
+# ResearchMind AI – Autonomous AI Research Agent
 
 ResearchMind AI is an intelligent research assistant that automates the research workflow using Generative AI, RAG, and AI-powered search.
 
@@ -195,14 +195,14 @@ ResearchMind AI is an intelligent research assistant that automates the research
 
 ---
 
-# 🌍 Live Portfolio Website
+#  Live Portfolio Website
 
 🔗 **Portfolio:**  
 [Visit My Live Portfolio](https://muhammadazfar-ai.github.io/portfolio/)
 
 ---
 
-# 📫 Connect With Me
+#  Connect With Me
 
 ## GitHub
 
@@ -216,11 +216,11 @@ ResearchMind AI is an intelligent research assistant that automates the research
 
 ## Email
 
-✉️ muhammadazfar2331@gmail.com
+ muhammadazfar2331@gmail.com
 
 ---
 
-# ⭐ Support
+# Support
 
 If you found this portfolio useful or inspiring, consider giving this repository a ⭐ on GitHub.
 
